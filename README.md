@@ -3,6 +3,7 @@
 **A non-destructive, bilingual-aware (Arabic/English) Office & PDF document processing suite for the terminal.**
 
 `py_office_tools` automates structural formatting, bilingual RTL/LTR typography, table styling, batch merging, table-of-contents generation, PDF manipulation, and LibreOffice PDF conversion—without ever overwriting original source files.
+<img width="1911" height="919" alt="py_office_tools_20261225_231825" src="https://github.com/user-attachments/assets/04d2ec12-8b19-406a-b761-2cb0f76251f4" />
 
 ---
 
