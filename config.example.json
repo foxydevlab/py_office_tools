@@ -1,0 +1,6 @@
+{
+  "output_dir": "output",
+  "logs_dir": "logs",
+  "default_browse_dir": "",
+  "default_template": "standard_a4.json"
+}

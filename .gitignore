@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime outputs, logs & personal config
+output/
+logs/
+config.json
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
